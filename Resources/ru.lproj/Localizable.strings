@@ -1,0 +1,25 @@
+/* Русский перевод. Ключи — английские строки из Stickers.swift, они должны совпадать символ в символ. */
+
+"Stickers" = "Стикеры";
+"Open" = "Открыть";
+"Open Stickers Folder" = "Папка со стикерами";
+"Quit" = "Выйти";
+"Open stickers folder" = "Открыть папку со стикерами";
+"Add to Favorites" = "В избранное";
+"Remove from Favorites" = "Убрать из избранного";
+"Show in Finder" = "Показать в Finder";
+"Move to Trash" = "Удалить";
+"Recent" = "Недавние";
+"All Stickers" = "Все стикеры";
+"Add Your Stickers" = "Добавь свои стикеры";
+"Drag GIFs into this window or put them in ~/Stickers. They'll show up here right away." = "Перетащи GIF в это окно или положи их в папку ~/Stickers. Они сразу появятся здесь.";
+"Open Folder" = "Открыть папку";
+"Allow Device Control and Data Access so stickers attach on their own. Until then they're only copied — paste with ⌘V." = "Разреши «Универсальный доступ», чтобы стикер прикреплялся сам. Пока он только копируется — вставляй через ⌘V.";
+"Allow" = "Разрешить";
+"attach" = "прикрепить";
+"select" = "выбрать";
+"close" = "закрыть";
+"Drop GIFs to add" = "Перетащи GIF, чтобы добавить";
+"Drop to add" = "Отпусти, чтобы добавить";
+"Files are copied to ~/Stickers" = "Файл скопируется в папку ~/Stickers";
+"Language" = "Язык";
