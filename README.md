@@ -6,6 +6,7 @@
   <img src="https://img.shields.io/badge/macOS_14%2B-1D1A18?style=for-the-badge&logo=apple&logoColor=F7F0E1" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Swift-1D1A18?style=for-the-badge&logo=swift&logoColor=F26B47" alt="Swift">
   <img src="https://img.shields.io/badge/MIT-1D1A18?style=for-the-badge" alt="MIT">
+  <a href="https://github.com/SindiSekkas/Stickers/releases/latest"><img src="https://img.shields.io/github/v/release/SindiSekkas/Stickers?style=for-the-badge&label=Download&labelColor=1D1A18&color=F26B47" alt="Download"></a>
 </p>
 
 Digging your own GIF stickers out of a file dialog every time you want to send one gets old fast. Stickers keeps them one shortcut away: press ⌃⌥S in Slack or any other app, click a sticker, and it's attached to the message you're writing, still animated. You hit send yourself.
@@ -27,7 +28,22 @@ Digging your own GIF stickers out of a file dialog every time you want to send o
 
 ## Install
 
-There's no prebuilt download yet. Building takes a few seconds and only needs the Xcode Command Line Tools (`xcode-select --install`):
+1. Download the `.dmg` from [Releases](https://github.com/SindiSekkas/Stickers/releases/latest). It runs on Apple Silicon and Intel.
+2. Open it and drag Stickers to Applications.
+3. The build is not notarized, so macOS blocks the first launch. Allow it in System Settings › Privacy & Security ("Open Anyway"), or run:
+
+   ```sh
+   xattr -d com.apple.quarantine /Applications/Stickers.app
+   ```
+
+Then press **Allow** at the bottom of the window and switch Stickers on in System Settings › Privacy & Security › Accessibility (Device Control and Data Access on the newest macOS). That lets Stickers press ⌘V for you; without it a sticker is only copied and you paste it yourself.
+
+To start it at login, add it in System Settings › General › Login Items.
+
+<details>
+<summary><b>Build from source</b></summary>
+
+Only the Xcode Command Line Tools are needed (`xcode-select --install`):
 
 ```sh
 git clone https://github.com/SindiSekkas/Stickers.git && cd Stickers
@@ -35,9 +51,9 @@ sh build.sh
 cp -R Stickers.app /Applications/ && open /Applications/Stickers.app
 ```
 
-Then press **Allow** at the bottom of the window and switch Stickers on in System Settings › Privacy & Security › Accessibility (Device Control and Data Access on the newest macOS). That lets Stickers press ⌘V for you; without it a sticker is only copied and you paste it yourself.
+`scripts/make-dmg.sh` builds the app and packs it into `build/Stickers-<version>.dmg` (needs `brew install create-dmg`).
 
-To start it at login, add it in System Settings › General › Login Items.
+</details>
 
 <details>
 <summary><b>Keep the permission across rebuilds</b></summary>
